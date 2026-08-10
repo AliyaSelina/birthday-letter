@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Birthday Girl 🎀</title>
+
+<style>
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    font-family: "Courier New", monospace;
+
+    background:
+        radial-gradient(circle at 10% 20%, rgba(255,255,255,.9) 0 2px, transparent 3px),
+        radial-gradient(circle at 90% 10%, rgba(255,255,255,.8) 0 2px, transparent 3px),
+        radial-gradient(circle at 30% 90%, rgba(255,255,255,.8) 0 2px, transparent 3px),
+        linear-gradient(
+            135deg,
+            #fff8fb 0%,
+            #ffeaf3 35%,
+            #f9dce9 65%,
+            #fff5f9 100%
+        );
+
+    background-size: 100px 100px;
+
+    color: #6d3a4d;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 15px;
+
+    position: relative;
+}
+
+
+/* =========================================
+   SOFT GLOW
+========================================= */
+
+body::before {
+    content: "";
+
+    position: fixed;
+
+    width: 350px;
+    height: 350px;
+
+    background: rgba(255, 183, 210, .25);
+
+    filter: blur(80px);
+
+    border-radius: 50%;
+
+    top: -100px;
+    left: -100px;
+
+    pointer-events: none;
+}
+
+body::after {
+    content: "";
+
+    position: fixed;
+
+    width: 300px;
+    height: 300px;
+
+    background: rgba(221, 177, 255, .18);
+
+    filter: blur(80px);
+
+    border-radius: 50%;
+
+    bottom: -100px;
+    right: -100px;
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   FLOATING DECORATIONS
+========================================= */
+
+.floating {
+    position: fixed;
+
+    pointer-events: none;
+
+    z-index: 1;
+
+    animation: floating 7s linear infinite;
+
+    opacity: .65;
+
+    user-select: none;
+}
+
+.floating:nth-child(1) {
+    left: 8%;
+    animation-delay: 0s;
+}
+
+.floating:nth-child(2) {
+    left: 22%;
+    animation-delay: 2s;
+}
+
+.floating:nth-child(3) {
+    left: 48%;
+    animation-delay: 1s;
+}
+
+.floating:nth-child(4) {
+    left: 72%;
+    animation-delay: 3s;
+}
+
+.floating:nth-child(5) {
+    left: 90%;
+    animation-delay: 1.5s;
+}
+
+@keyframes floating {
+
+    0% {
+        bottom: -40px;
+        transform: translateX(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateX(20px) rotate(180deg);
+    }
+
+    100% {
+        bottom: 110%;
+        transform: translateX(-20px) rotate(360deg);
+    }
+}
+
+
+/* =========================================
+   MAIN CARD
+========================================= */
+
+.card {
+
+    width: 100%;
+    max-width: 570px;
+
+    background: rgba(255, 249, 252, .92);
+
+    border: 2px solid #e8a8bd;
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 25px 60px rgba(173, 90, 120, .18),
+        0 0 0 8px rgba(255,255,255,.45);
+
+    overflow: hidden;
+
+    position: relative;
+
+    z-index: 5;
+
+    backdrop-filter: blur(8px);
+}
+
+
+/* =========================================
+   TOP HEADER
+========================================= */
+
+.header {
+
+    background:
+        linear-gradient(
+            135deg,
+            #f7b8cd,
+            #f5cad9,
+            #edb1ca
+        );
+
+    padding: 18px 22px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    border-bottom: 2px solid #dfa0b8;
+}
+
+.header-title {
+
+    color: #7e4057;
+
+    font-size: clamp(14px, 4vw, 18px);
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+.bows {
+    font-size: 20px;
+}
+
+
+/* =========================================
+   DECORATIVE TOP
+========================================= */
+
+.top-decoration {
+
+    text-align: center;
+
+    padding: 15px 10px 5px;
+
+    color: #d97b9d;
+
+    font-size: 20px;
+
+    letter-spacing: 5px;
+}
+
+.small-text {
+
+    text-align: center;
+
+    color: #a96a80;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.content {
+
+    padding:
+        10px
+        clamp(18px, 6vw, 45px)
+        35px;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   MAIN TITLE
+========================================= */
+
+.title {
+
+    font-family: Georgia, serif;
+
+    font-style: italic;
+
+    color: #9d4d6d;
+
+    font-size: clamp(28px, 8vw, 43px);
+
+    line-height: 1.15;
+
+    margin-top: 5px;
+}
+
+.subtitle {
+
+    margin-top: 8px;
+
+    color: #a96a80;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   BOW
+========================================= */
+
+.big-bow {
+
+    margin: 18px auto 5px;
+
+    width: 80px;
+
+    height: 45px;
+
+    position: relative;
+}
+
+.big-bow::before,
+.big-bow::after {
+
+    content: "🎀";
+
+    position: absolute;
+
+    font-size: 38px;
+
+    top: 0;
+}
+
+.big-bow::before {
+    left: -10px;
+}
+
+.big-bow::after {
+    right: -10px;
+}
+
+
+/* =========================================
+   AGE
+========================================= */
+
+.age {
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(65px, 18vw, 100px);
+
+    font-weight: bold;
+
+    color: #e48baa;
+
+    line-height: 1;
+
+    text-shadow:
+        3px 3px white,
+        6px 6px rgba(218, 128, 159, .2);
+
+    margin: 5px 0;
+}
+
+.age-text {
+
+    color: #a85b76;
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================
+   CAKE
+========================================= */
+
+.cake-area {
+
+    margin: 25px auto 20px;
+
+    position: relative;
+
+    width: 190px;
+
+    height: 150px;
+}
+
+.candle {
+
+    position: absolute;
+
+    width: 14px;
+
+    height: 40px;
+
+    background: repeating-linear-gradient(
+        45deg,
+        #fff,
+        #fff 5px,
+        #f3a4bc 5px,
+        #f3a4bc 10px
+    );
+
+    border: 2px solid #a85c74;
+
+    top: 5px;
+
+    border-radius: 4px;
+}
+
+.candle.one {
+    left: 65px;
+}
+
+.candle.two {
+    right: 65px;
+}
+
+.flame {
+
+    position: absolute;
+
+    top: -25px;
+
+    left: 0px;
+
+    font-size: 18px;
+
+    animation: flicker .7s infinite alternate;
+}
+
+@keyframes flicker {
+
+    from {
+        transform: scale(.9);
+    }
+
+    to {
+        transform: scale(1.1);
+    }
+}
+
+
+/* CAKE */
+
+.cake-top {
+
+    position: absolute;
+
+    width: 145px;
+
+    height: 35px;
+
+    background: #f8b2c8;
+
+    border: 4px solid #9d526a;
+
+    border-radius: 8px 8px 3px 3px;
+
+    top: 42px;
+
+    left: 22px;
+}
+
+.cake-middle {
+
+    position: absolute;
+
+    width: 165px;
+
+    height: 50px;
+
+    background: #ffe0ea;
+
+    border: 4px solid #9d526a;
+
+    top: 70px;
+
+    left: 12px;
+
+    border-radius: 5px;
+}
+
+.cake-bottom {
+
+    position: absolute;
+
+    width: 185px;
+
+    height: 25px;
+
+    background: #ed8eac;
+
+    border: 4px solid #9d526a;
+
+    top: 115px;
+
+    left: 2px;
+
+    border-radius: 4px;
+}
+
+
+/* =========================================
+   LETTER
+========================================= */
+
+.letter {
+
+    text-align: left;
+
+    background: #fffafb;
+
+    border: 1px solid #edbfd0;
+
+    border-radius: 18px;
+
+    padding: clamp(18px, 5vw, 25px);
+
+    box-shadow:
+        0 8px 20px rgba(164, 87, 116, .08);
+
+    position: relative;
+}
+
+.letter::before {
+
+    content: "🎀";
+
+    position: absolute;
+
+    top: -17px;
+
+    right: 15px;
+
+    font-size: 28px;
+}
+
+.letter-title {
+
+    text-align: center;
+
+    color: #c36184;
+
+    font-family: Georgia, serif;
+
+    font-style: italic;
+
+    font-size: 21px;
+
+    margin-bottom: 18px;
+}
+
+.letter p {
+
+    font-size: clamp(13px, 3.7vw, 15px);
+
+    line-height: 1.8;
+
+    margin-bottom: 16px;
+
+    color: #6f4555;
+}
+
+.letter p:last-child {
+    margin-bottom: 0;
+}
+
+.highlight {
+
+    color: #c25e81;
+
+    font-weight: bold;
+}
+
+
+/* =========================================
+   DIVIDERS
+========================================= */
+
+.divider {
+
+    text-align: center;
+
+    color: #d783a0;
+
+    margin: 18px 0;
+
+    letter-spacing: 5px;
+}
+
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.surprise-btn {
+
+    display: block;
+
+    margin: 25px auto 0;
+
+    border: none;
+
+    background: #e88eae;
+
+    color: white;
+
+    padding: 14px 25px;
+
+    border-radius: 30px;
+
+    font-family: "Courier New", monospace;
+
+    font-weight: bold;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 15px rgba(204, 101, 135, .25);
+
+    transition: all .25s ease;
+}
+
+.surprise-btn:hover {
+
+    transform: translateY(-3px);
+
+    background: #dc779c;
+
+    box-shadow:
+        0 9px 20px rgba(204, 101, 135, .3);
+}
+
+.surprise-btn:active {
+
+    transform: scale(.97);
+}
+
+
+/* =========================================
+   SURPRISE
+========================================= */
+
+#surprise {
+
+    display: none;
+
+    margin-top: 20px;
+
+    padding: 18px;
+
+    background: #fff0f5;
+
+    border: 1px dashed #d889a5;
+
+    border-radius: 15px;
+
+    color: #bd5d7e;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    animation: appear .5s ease;
+}
+
+@keyframes appear {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(10px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+}
+
+
+/* =========================================
+   SIGNATURE
+========================================= */
+
+.signature {
+
+    text-align: center;
+
+    margin-top: 25px;
+
+    color: #a96a80;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+}
+
+.signature-name {
+
+    display: inline-block;
+
+    margin-top: 5px;
+
+    font-family: Georgia, serif;
+
+    font-style: italic;
+
+    font-size: clamp(20px, 5vw, 25px);
+
+    color: #c45f83;
+
+    text-shadow: 1px 1px #fff;
+}
+
+.signature-bows {
+
+    color: #d36f92;
+
+    font-size: 18px;
+
+    letter-spacing: 4px;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    body {
+
+        align-items: flex-start;
+
+        padding: 15px 8px;
+    }
+
+    .card {
+
+        border-radius: 22px;
+    }
+
+    .header {
+
+        padding: 15px;
+    }
+
+    .bows {
+
+        font-size: 16px;
+    }
+
+    .content {
+
+        padding-left: 13px;
+
+        padding-right: 13px;
+    }
+
+    .letter {
+
+        padding: 17px;
+    }
+
+    .letter p {
+
+        line-height: 1.7;
+    }
+
+    .cake-area {
+
+        transform: scale(.9);
+
+        margin-top: 15px;
+
+        margin-bottom: 5px;
+    }
+}
+
+
+/* =========================================
+   TABLET / IPAD
+========================================= */
+
+@media (min-width: 481px) and (max-width: 900px) {
+
+    body {
+
+        padding: 25px;
+    }
+
+    .card {
+
+        max-width: 600px;
+    }
+}
+
+
+/* =========================================
+   LANDSCAPE PHONE
+========================================= */
+
+@media (max-height: 550px) and (orientation: landscape) {
+
+    body {
+
+        align-items: flex-start;
+    }
+
+    .card {
+
+        margin: 10px auto;
+    }
+}
+
+
+/* =========================================
+   REDUCE ANIMATION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+
+        animation: none !important;
+
+        transition: none !important;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- FLOATING DECORATIONS -->
+
+<div class="floating">♡</div>
+<div class="floating">✦</div>
+<div class="floating">🎀</div>
+<div class="floating">♡</div>
+<div class="floating">✦</div>
+
+
+<!-- =========================================
+     MAIN CARD
+========================================= -->
+
+<div class="card">
+
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+        <div class="header-title">
+            ♡ BIRTHDAY LETTER
+        </div>
+
+        <div class="bows">
+            🎀 ˚₊‧
+        </div>
+
+    </div>
+
+
+    <!-- TOP DECORATION -->
+
+    <div class="top-decoration">
+        ♡ ─── 🎀 ─── ♡
+    </div>
+
+    <div class="small-text">
+        FOR MY FAVOURITE GIRL
+    </div>
+
+
+    <!-- CONTENT -->
+
+    <div class="content">
+
+
+        <!-- TITLE -->
+
+        <div class="title">
+            Happy Birthday,
+            <br>
+            Birthday Girl ♡
+        </div>
+
+
+        <div class="subtitle">
+            ANOTHER YEAR OF YOU ✧
+        </div>
+
+
+        <!-- BOW -->
+
+        <div class="big-bow">
+            🎀
+        </div>
+
+
+        <!-- AGE -->
+
+        <div class="age">
+            22
+        </div>
+
+        <div class="age-text">
+            twenty two & lovely
+        </div>
+
+
+        <!-- CAKE -->
+
+        <div class="cake-area">
+
+            <div class="candle one">
+                <div class="flame">🔥</div>
+            </div>
+
+            <div class="candle two">
+                <div class="flame">🔥</div>
+            </div>
+
+            <div class="cake-top"></div>
+
+            <div class="cake-middle"></div>
+
+            <div class="cake-bottom"></div>
+
+        </div>
+
+
+        <!-- =================================
+             PERSONAL LETTER
+        ================================== -->
+
+        <div class="letter">
+
+            <div class="letter-title">
+                a little letter for you ♡
+            </div>
+
+
+            <p>
+                You know what's kind of crazy?
+                We literally met in
+                <span class="highlight">
+                    kindergarten
+                </span>.
+            </p>
+
+
+            <p>
+                And somehow, after all these years,
+                you're still here having to deal with
+                my silly self. 😭 I guess I really did
+                find a way to stay in your life.
+            </p>
+
+
+            <div class="divider">
+                ♡ 🎀 ♡
+            </div>
+
+
+            <p>
+                I think one of my favourite things about
+                our friendship is that I can always find
+                some stupid little way to make you laugh.
+                Even if the joke is absolutely ridiculous,
+                at least I know I can probably get a smile
+                out of you. And honestly, that's something
+                I'll always love.
+            </p>
+
+
+            <p>
+                But more than anything, I just really
+                appreciate
+                <span class="highlight">
+                    you existing
+                </span>.
+            </p>
+
+
+            <p>
+                You're genuinely one of those people I
+                admire so much. You're kind, you know your
+                worth, you work hard, and you're actually
+                really good at your studies. And somehow,
+                on top of all that, you're also really,
+                really pretty. Like... it's a little unfair
+                actually. 😭🎀
+            </p>
+
+
+            <p>
+                I'm really proud of the person you've
+                become, and I hope you know that you
+                deserve all the good things that come
+                your way.
+            </p>
+
+
+            <div class="divider">
+                ✧ ─── ♡ ─── ✧
+            </div>
+
+
+            <p>
+                So for your 22nd birthday, I hope life
+                is gentle with you. I hope you get the
+                things you've been quietly wishing for,
+                the success you've been working towards,
+                and so many reasons to smile.
+            </p>
+
+
+            <p>
+                And obviously, I hope I get to be there
+                for more of it — more random conversations,
+                more stupid jokes, more memories, and
+                probably me embarrassing you somehow. 😭
+            </p>
+
+
+            <p>
+                Thank you for being you.
+                <span class="highlight">
+                    Truly.
+                </span>
+            </p>
+
+
+            <p>
+                From kindergarten until now,
+                and hopefully for many, many more years.
+                ♡
+            </p>
+
+        </div>
+
+
+        <!-- =================================
+             SURPRISE BUTTON
+        ================================== -->
+
+        <button
+            class="surprise-btn"
+            onclick="showSurprise()">
+
+            🎀 OPEN YOUR LITTLE SURPRISE 🎀
+
+        </button>
+
+
+        <!-- SURPRISE -->
+
+        <div id="surprise">
+
+            ✨ YOU ARE OFFICIALLY 22! ✨
+
+            <br><br>
+
+            In case nobody has reminded you today:
+
+            <br>
+
+            <strong>
+                You are loved.
+                You are pretty.
+                You are capable.
+                You are doing better than you think.
+            </strong>
+
+            <br><br>
+
+            Now go enjoy your birthday,
+            birthday girl. 🎂🎀💗
+
+            <br><br>
+
+            And yes...
+
+            <br>
+
+            you're stuck with me. ♡😭
+
+        </div>
+
+
+        <!-- =================================
+             SIGNATURE
+        ================================== -->
+
+        <div class="signature">
+
+            with lots of love,
+
+            <br>
+
+            <span class="signature-name">
+                Aliya Selina ♡
+            </span>
+
+            <br>
+
+            <span class="signature-bows">
+                🎀 ♡ 🎀
+            </span>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* =========================================
+   SURPRISE FUNCTION
+========================================= */
+
+function showSurprise() {
+
+    const surprise =
+        document.getElementById("surprise");
+
+    surprise.style.display = "block";
+
+
+    const decorations = [
+        "♡",
+        "♥",
+        "🎀",
+        "✦",
+        "✨",
+        "🌸"
+    ];
+
+
+    for (let i = 0; i < 35; i++) {
+
+        const item =
+            document.createElement("div");
+
+
+        item.innerHTML =
+            decorations[
+                Math.floor(
+                    Math.random() *
+                    decorations.length
+                )
+            ];
+
+
+        item.style.position = "fixed";
+
+        item.style.left =
+            Math.random() * 100 + "vw";
+
+        item.style.top = "-40px";
+
+        item.style.fontSize =
+            (14 + Math.random() * 22) + "px";
+
+        item.style.zIndex = "100";
+
+        item.style.pointerEvents = "none";
+
+        item.style.transition =
+            "top 4s linear, transform 4s linear";
+
+
+        document.body.appendChild(item);
+
+
+        setTimeout(() => {
+
+            item.style.top = "110vh";
+
+            item.style.transform =
+                "rotate(" +
+                (Math.random() * 720 - 360) +
+                "deg)";
+
+        }, 100 + Math.random() * 500);
+
+
+        setTimeout(() => {
+
+            item.remove();
+
+        }, 5000);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
+
